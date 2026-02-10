@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Администратор - Магазин обуви</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar {
+            background: #9f7aea;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .container {
+            padding: 20px;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+        .users-table, .goods-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+        }
+        .users-table th, .goods-table th {
+            background: #9f7aea;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        .users-table td, .goods-table td {
+            border: 1px solid #e2e8f0;
+            padding: 10px;
+        }
+        .users-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        .btn {
+            padding: 8px 16px;
+            background: #9f7aea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-logout {
+            background: #e53e3e;
+        }
+        .btn-action {
+            padding: 5px 10px;
+            font-size: 12px;
+            margin: 2px;
+        }
+        .role-badge {
+            background: #805ad5;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h2>👟 Магазин обуви</h2>
+        <div>
+            <span style="margin-right: 20px;">{{ user.uname }}</span>
+            <span class="role-badge">Администратор</span>
+            <a href="{% url 'logout' %}" class="btn btn-logout" style="margin-left: 20px;">Выйти</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>Панель администратора</h1>
+        <p>Добро пожаловать, {{ user.uname }}!</p>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Пользователи</h3>
+                <p style="font-size: 24px; font-weight: bold;">{{ users.count }}</p>
+            </div>
+            <div class="stat-card">
+                <h3>Товары</h3>
+                <p style="font-size: 24px; font-weight: bold;">{{ goods.count }}</p>
+            </div>
+        </div>
+
+        <h2>Возможности администратора:</h2>
+        <ul>
+            <li>Просмотр/добавление/редактирование/удаление товаров</li>
+            <li>Просмотр/добавление/редактирование/удаление заказов</li>
+            <li>Управление пользователями</li>
+        </ul>
+
+        <h2>Пользователи системы</h2>
+        <table class="users-table">
+            <tr>
+                <th>Имя</th>
+                <th>Логин</th>
+                <th>Роль</th>
+                <th>Действия</th>
+            </tr>
+            {% for u in users %}
+            <tr>
+                <td>{{ u.uname }}</td>
+                <td>{{ u.login }}</td>
+                <td>{{ u.role.rname }}</td>
+                <td>
+                    <button class="btn btn-action">Редактировать</button>
+                    <button class="btn btn-action" style="background: #e53e3e;">Удалить</button>
+                </td>
+            </tr>
+            {% empty %}
+            <tr>
+                <td colspan="4">Нет пользователей</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <h2>Товары</h2>
+        <table class="goods-table">
+            <tr>
+                <th>Название</th>
+                <th>Артикул</th>
+                <th>Цена</th>
+                <th>В наличии</th>
+                <th>Действия</th>
+            </tr>
+            {% for good in goods %}
+            <tr>
+                <td>{{ good.gname }}</td>
+                <td>{{ good.article }}</td>
+                <td>{{ good.price }} руб.</td>
+                <td>{{ good.quantity_in_stock }} шт.</td>
+                <td>
+                    <button class="btn btn-action">Редактировать</button>
+                    <button class="btn btn-action" style="background: #e53e3e;">Удалить</button>
+                </td>
+            </tr>
+            {% empty %}
+            <tr>
+                <td colspan="5">Нет товаров</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <div style="margin-top: 30px;">
+            <button class="btn" onclick="addGood()">Добавить товар</button>
+            <button class="btn" onclick="addUser()">Добавить пользователя</button>
+        </div>
+    </div>
+
+    <script>
+        function addGood() {
+            alert('Добавление товара (в реальной системе здесь будет форма)');
+        }
+        function addUser() {
+            alert('Добавление пользователя (в реальной системе здесь будет форма)');
+        }
+    </script>
+</body>
+</html>
