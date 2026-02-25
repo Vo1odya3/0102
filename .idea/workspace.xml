@@ -4,20 +4,24 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0ec8ffea-6bfa-4d6e-a24f-f22b32cd8006" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/TWF.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/workproject/work/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/workproject/work/templates/admin.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/workproject/work/templates/client.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/workproject/work/templates/guest.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/workproject/work/templates/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/workproject/work/templates/manager.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/workproject/work/urls.py" afterDir="false" />
+    <list default="true" id="0ec8ffea-6bfa-4d6e-a24f-f22b32cd8006" name="Changes" comment="first commit shoe store">
+      <change afterPath="$PROJECT_DIR$/workproject/templates/admin.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/workproject/templates/client.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/workproject/templates/guest.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/workproject/templates/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/workproject/templates/manager.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/TWF.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/TWF.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/workproject/work/forms.py" beforeDir="false" afterPath="$PROJECT_DIR$/workproject/work/forms.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/workproject/work/templates/admin.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/workproject/work/templates/client.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/workproject/work/templates/guest.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/workproject/work/templates/login.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/workproject/work/templates/manager.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/workproject/work/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/workproject/work/urls.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,11 +39,22 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Vo1odya3&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Vo1odya3/0102.git&quot;,
+    &quot;accountId&quot;: &quot;85fb1810-5eb0-487a-bd8f-8eaeffb4c5d7&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
   <component name="ProjectId" id="39PxtKjLNkzoC972AmzhDwNWTQe" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -48,14 +63,51 @@
   "keyToString": {
     "DefaultHtmlFileTemplate": "HTML File",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true"
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "/home/KHPK.RU/student-pro/Рабочий стол/TWF",
+    "run.code.analysis.last.selected.profile": "aDefault"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/workproject" />
+      <recent name="$PROJECT_DIR$/workproject/static" />
+      <recent name="$PROJECT_DIR$/workproject/static/css" />
+      <recent name="$PROJECT_DIR$/workproject/work" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Unnamed" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="TWF" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-d7ad00fb9fc3-c546a90a8094-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-242.23726.102" />
+        <option value="bundled-python-sdk-f2b7a9f6281b-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.142" />
       </set>
     </attachedChunks>
   </component>
@@ -68,6 +120,19 @@
       <option name="presentableId" value="Default" />
       <updated>1770611721010</updated>
     </task>
+    <task id="LOCAL-00001" summary="first commit shoe store">
+      <option name="closed" value="true" />
+      <created>1770731544630</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1770731544630</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first commit shoe store" />
+    <option name="LAST_COMMIT_MESSAGE" value="first commit shoe store" />
   </component>
 </project>

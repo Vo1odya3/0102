@@ -1,5 +1,5 @@
+# work/forms.py
 from django import forms
-
 
 class LoginForm(forms.Form):
     login = forms.CharField(
@@ -9,7 +9,6 @@ class LoginForm(forms.Form):
             'placeholder': 'Введите логин'
         })
     )
-
     password = forms.CharField(
         widget=forms.PasswordInput(attrs={
             'class': 'form-control',

@@ -1,0 +1,242 @@
+/* ========================================
+   КОНТЕЙНЕР ТОВАРОВ
+   ======================================== */
+
+.goods-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* ========================================
+   КАРТОЧКА ТОВАРА
+   ======================================== */
+
+.good-card {
+    display: grid;
+    grid-template-columns: 250px 1fr 180px;
+    gap: 25px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border: 2px solid #e0e0e0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.good-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ========================================
+   ЦВЕТОВОЕ ВЫДЕЛЕНИЕ КАРТОЧЕК
+   ======================================== */
+
+.good-card.high-discount {
+    background-color: #2E8B57;
+    border-color: #2E8B57;
+}
+
+.good-card.high-discount h3,
+.good-card.high-discount strong {
+    color: #fff;
+}
+
+.good-card.high-discount p,
+.good-card.high-discount div {
+    color: #e8f5e9;
+}
+
+.good-card.out-of-stock-row {
+    background-color: #87CEEB;
+    border-color: #87CEEB;
+}
+
+.good-card.out-of-stock-row h3,
+.good-card.out-of-stock-row strong {
+    color: #003366;
+}
+
+/* ========================================
+   ФОТО ТОВАРА
+   ======================================== */
+
+.good-photo-container {
+    width: 100%;
+    height: 220px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+
+.good-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ========================================
+   ИНФОРМАЦИЯ О ТОВАРЕ
+   ======================================== */
+
+.good-info h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.good-info p {
+    margin: 8px 0;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.good-info strong {
+    color: #333;
+    font-weight: 600;
+}
+
+/* ========================================
+   БАДЖ СКИДКИ
+   ======================================== */
+
+.discount-badge {
+    display: inline-block;
+    background-color: #ff4444;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+/* ========================================
+   ЦЕНЫ
+   ======================================== */
+
+.price-container {
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+.good-card.high-discount .price-container {
+    background-color: rgba(255,255,255,0.2);
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #ff0000;
+    margin-right: 15px;
+    font-size: 16px;
+}
+
+.new-price {
+    color: #000;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.regular-price {
+    color: #000;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* ========================================
+   СТАТУС НАЛИЧИЯ
+   ======================================== */
+
+.stock-status {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.in-stock {
+    color: #28a745;
+    background-color: #d4edda;
+}
+
+.out-of-stock {
+    color: #dc3545;
+    background-color: #f8d7da;
+}
+
+/* ========================================
+   ПРАВАЯ КОЛОНКА - СКИДКА
+   ======================================== */
+
+.good-discount {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.good-card.high-discount .good-discount {
+    background-color: rgba(255,255,255,0.2);
+}
+
+.discount-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.good-card.high-discount .discount-label {
+    color: #e8f5e9;
+}
+
+.discount-value {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff4444;
+}
+
+.good-card.high-discount .discount-value {
+    color: #fff;
+}
+
+/* ========================================
+   ФИЛЬТРЫ И СОРТИРОВКА
+   ======================================== */
+
+.filters {
+    margin-bottom: 20px;
+}
+
+.filters .btn {
+    margin-right: 10px;
+}
+
+/* ========================================
+   АДАПТИВНОСТЬ
+   ======================================== */
+
+@media (max-width: 768px) {
+    .good-card {
+        grid-template-columns: 1fr;
+    }
+
+    .good-photo-container {
+        height: 200px;
+    }
+
+    .good-discount {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+}

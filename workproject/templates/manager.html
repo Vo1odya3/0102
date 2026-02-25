@@ -1,0 +1,94 @@
+{% extends 'base.html' %}
+
+{% block title %}Менеджер - Магазин обуви{% endblock %}
+
+{% block header_content %}
+<p>{{ user.uname }} | <strong>Менеджер</strong></p>
+{% endblock %}
+
+{% block nav_links %}
+<a href="{% url 'logout' %}">Выйти</a>
+{% endblock %}
+
+{% block content %}
+<h2>Панель менеджера</h2>
+<p style="margin-bottom: 30px; color: #666;">Добро пожаловать, {{ user.uname }}!</p>
+
+<div class="stats">
+    <div class="stat-card">
+        <h3>Всего товаров</h3>
+        <p>{{ goods.count }}</p>
+    </div>
+</div>
+
+<h3>Товары в магазине</h3>
+
+<div class="filters">
+    <button class="btn">Фильтровать</button>
+    <button class="btn">Сортировать</button>
+</div>
+
+<div class="goods-container">
+    {% for good in goods %}
+    <div class="good-card 
+        {% if good.discount > 15 %}high-discount{% endif %}
+        {% if good.quantity_in_stock == 0 %}out-of-stock-row{% endif %}
+    ">
+        <div class="good-photo-container">
+            {% if good.photo %}
+                <img src="{{ good.photo }}" alt="{{ good.gname }}" class="good-photo">
+            {% else %}
+                <img src="/static/picture.png" alt="Нет фото" class="good-photo">
+            {% endif %}
+        </div>
+        
+        <div class="good-info">
+            <h3>
+                {{ good.gname }}
+                {% if good.discount > 0 %}
+                    <span class="discount-badge">-{{ good.discount }}%</span>
+                {% endif %}
+            </h3>
+            
+            <p><strong>Категория:</strong> {{ good.category.cname }}</p>
+            <p><strong>Описание:</strong> {{ good.description|truncatechars:150 }}</p>
+            <p><strong>Производитель:</strong> {{ good.manufacturer.mname }}</p>
+            <p><strong>Поставщик:</strong> {{ good.supplier.supname }}</p>
+            
+            <div class="price-container">
+                {% if good.discount > 0 %}
+                    <span class="old-price">{{ good.price }} руб.</span>
+                    <span class="new-price">{{ good.final_price|floatformat:0 }} руб.</span>
+                {% else %}
+                    <span class="regular-price">{{ good.price }} руб.</span>
+                {% endif %}
+            </div>
+            
+            <p><strong>Единица измерения:</strong> {{ good.uom }}</p>
+            
+            <p>
+                <strong>Количество на складе:</strong> 
+                <span class="stock-status {% if good.quantity_in_stock == 0 %}out-of-stock{% else %}in-stock{% endif %}">
+                    {{ good.quantity_in_stock }} шт.
+                    {% if good.quantity_in_stock == 0 %}
+                        (нет в наличии)
+                    {% endif %}
+                </span>
+            </p>
+            
+            <div style="margin-top: 15px;">
+                <button class="btn">Редактировать</button>
+                <button class="btn btn-danger">Удалить</button>
+            </div>
+        </div>
+        
+        <div class="good-discount">
+            <div class="discount-label">Действующая<br>скидка</div>
+            <div class="discount-value">{{ good.discount }}%</div>
+        </div>
+    </div>
+    {% empty %}
+    <p>Товаров пока нет</p>
+    {% endfor %}
+</div>
+{% endblock %}
